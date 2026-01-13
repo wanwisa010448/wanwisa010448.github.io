@@ -1,0 +1,54 @@
+[
+  {
+    "query": "abstract blue teal technology network background minimalist",
+    "image_info": {
+      "url": "https://img.pikbest.com/backgrounds/20250407/a-dark-teal-blue-abstract-network-technology-background_11652929.jpg!sw800",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 125148,
+      "width": 800,
+      "height": 450,
+      "total_pixels": 360000,
+      "basic_score": 0.8175887852099993,
+      "file_name": "abstract-blue-teal-technology-network-wave-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 96.0,
+      "explanation": "The image is an excellent match for the search query, perfectly executing the 'blue teal' and 'technology' themes with a high-quality wireframe network design. The composition is clean with ample negative space at the top, making it ideal for use as a background. It is sharp, professional, and free of any watermarks.",
+      "file_name": "abstract-blue-teal-technology-network-wave-background.jpg",
+      "caption": "A futuristic abstract background featuring a flowing, undulating wireframe mesh in deep blue and teal with glowing connection points, symbolizing digital data and network technology.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "abstract blue teal technology network background minimalist",
+    "image_info": {
+      "url": "https://static.vecteezy.com/system/resources/previews/053/074/546/non_2x/blue-abstract-tech-minimal-background-vector.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 64314,
+      "width": 1470,
+      "height": 980,
+      "total_pixels": 1440600,
+      "basic_score": 0.8868786805493029,
+      "file_name": "abstract-blue-teal-tech-circuit-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features the requested color palette (blue/teal) and incorporates distinct technological elements (circuit lines, geometric layers) while maintaining a minimalist aesthetic suitable for a background. The image is clean, sharp, and free of watermarks.",
+      "file_name": "abstract-blue-teal-tech-circuit-background.jpg",
+      "caption": "An abstract technology background featuring layered geometric shapes in shades of blue and teal, overlaid with thin, connecting circuit board lines and a soft lighting effect.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
